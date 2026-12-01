@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/213n4q7nnjytf.css","style"]
+:HL["/_next/static/chunks/1rh4r_iis0l0u.css","style"]
 :HL["/_next/static/media/GeistMono_Variable.p.2vtemngyy8z-u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/Geist_Variable-s.p.43azbxi7zpibd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"mongodb-schema-design","h":96,"c":"$Q2"}]]
-0:{"b":"4YEsGJJ2Co-z25IF48Lry","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"NwEPO_BIz1vk3233B65JM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
