@@ -4,4 +4,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"prompt-psychology-myth","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"contentType","t":"d","k":"writing","s":["components","content","deep-q-learning","investments","lib","menu","mlpack-on-windows","mongodb-schema-design","press","quotes","rss","writing"]},"h":96,"c":"$Q2"}]]
-0:{"b":"vvt-nmUhxiJGKe2gjus5h","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Q-XXk9iHQ2DTmU3Dt92aK","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
