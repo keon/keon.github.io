@@ -2,4 +2,4 @@
 :HL["/_next/static/media/GeistMono_Variable.p.2vtemngyy8z-u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/Geist_Variable-s.p.43azbxi7zpibd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"wfmb4qGfLOav_8lcKQDLz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"SnEWTTJp8SxGmot3CFewc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
